@@ -1,4 +1,4 @@
-# RCAF website — Vercel-ready static project
+# RCAF website
 
 This is a **complete static website** for the RegTech Compliance Automation Framework (RCAF). It uses ordinary HTML, CSS and JavaScript, so **no build system, subscription, database, or API key is required**.
 
